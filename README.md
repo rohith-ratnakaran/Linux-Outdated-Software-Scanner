@@ -1,4 +1,4 @@
-# Outdated Software Checker
+# Linux Outdated Software Scanner
 
 A Python tool for Linux that lists software with newer versions available.
 It only reports. It never installs or changes anything.
@@ -18,9 +18,9 @@ pacman (Arch, Manjaro), zypper (openSUSE).
 pip install requests
 
 ## Usage
-python outdated_software_checker.py
-python outdated_software_checker.py --json report.json
-python outdated_software_checker.py --cve --cve-limit 10
+python outdated_software_scanner.py
+python outdated_software_scanner.py --json report.json
+python outdated_software_scanner.py --cve --cve-limit 10
 
 ## Limits
 - The vulnerability lookup is best effort. It works for Debian, Ubuntu,
